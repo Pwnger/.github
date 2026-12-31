@@ -34,8 +34,8 @@ Your device is a service in the Tor network, and messages go straight from one d
 | Platform | Repository | What it is |
 |---|---|---|
 | **Android** | [android-client](https://github.com/Pwnger/android-client) | APK for Android 10 and newer |
-| **Linux** | [linux-client](https://github.com/Pwnger/linux-client) | deb, rpm, AppImage, Flatpak, Snap; a window and a console |
-| **Windows** | [windows-client](https://github.com/Pwnger/windows-client) | an installer for Windows 10 1809 and newer; no Bluetooth yet |
+| **Linux** | [linux-client](https://github.com/Pwnger/linux-client) | deb, rpm, AppImage, Flatpak, Snap for x86_64 and aarch64; a window, also for phones, and a console |
+| **Windows** | [windows-client](https://github.com/Pwnger/windows-client) | installers for x64 (Windows 10 1809 and newer) and Arm64 (Windows 11); no Bluetooth yet |
 | **macOS** | [macos-client](https://github.com/Pwnger/macos-client) | dmg for Apple silicon, macOS 15 and newer; no Bluetooth yet |
 | **iOS** | [ios-client](https://github.com/Pwnger/ios-client) | in work |
 | **Core** | [core](https://github.com/Pwnger/core) | protocol, encryption, network |

@@ -34,8 +34,8 @@
 | Система | Репозиторий | Что это |
 |---|---|---|
 | **Android** | [android-client](https://github.com/Pwnger/android-client) | APK для Android 10 и новее |
-| **Linux** | [linux-client](https://github.com/Pwnger/linux-client) | deb, rpm, AppImage, Flatpak, Snap; окно и консоль |
-| **Windows** | [windows-client](https://github.com/Pwnger/windows-client) | установщик для Windows 10 1809 и новее; Bluetooth пока нет |
+| **Linux** | [linux-client](https://github.com/Pwnger/linux-client) | deb, rpm, AppImage, Flatpak, Snap для x86_64 и aarch64; окно, в том числе для телефонов, и консоль |
+| **Windows** | [windows-client](https://github.com/Pwnger/windows-client) | установщики для x64 (Windows 10 1809 и новее) и Arm64 (Windows 11); Bluetooth пока нет |
 | **macOS** | [macos-client](https://github.com/Pwnger/macos-client) | dmg для Apple silicon, macOS 15 и новее; Bluetooth пока нет |
 | **iOS** | [ios-client](https://github.com/Pwnger/ios-client) | в работе |
 | **Ядро** | [core](https://github.com/Pwnger/core) | протокол, шифрование, сеть |
