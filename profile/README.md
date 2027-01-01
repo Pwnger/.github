@@ -27,6 +27,7 @@ Your device is a service in the Tor network, and messages go straight from one d
 - **No accounts and no servers of the project.** Nobody holds a list of who talks to whom; what can still be guessed from the time of traffic is in [Limits](https://github.com/Pwnger/core/blob/main/docs/limits.md). A mailbox for the time you are offline is optional and runs on a Linux computer of yours.
 - **Works without the internet.** Messages pass through other people's phones, which cannot read them but do see the address each one goes to.
 - **Text, voice, photos, video, files up to 256 MB, places, stories, checklists, stickers and sets of them, groups up to 32 people, channels.**
+- **Translation on the device.** Messages in 59 languages; nothing leaves the device.
 - **View once, disappearing messages, hidden chats, a duress password, an encrypted backup.**
 
 ## Repositories
